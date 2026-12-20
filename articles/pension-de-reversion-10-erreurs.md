@@ -3,7 +3,7 @@ title: "Pension de réversion : les 10 erreurs qui font perdre des milliers d'eu
 description: "La réversion n'est jamais versée d'office. Délai de 12 mois, plafond, régimes complémentaires : les 10 erreurs qui coûtent le plus cher et quoi faire à la place."
 theme: reversion
 date: 2026-12-19
-publish: non
+publish: oui
 ---
 La pension de réversion n'est jamais versée d'office : il faut la demander, et chaque erreur se paie en mois perdus. Voici les 10 erreurs les plus fréquentes, avec ce qu'il faut faire à la place. Règles vérifiées le 19 décembre 2026.
 

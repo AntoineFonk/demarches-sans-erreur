@@ -3,7 +3,7 @@ title: "Pension de réversion 2027 : plafond de ressources, calcul et exemples c
 description: "Plafond de ressources 2026-2027, ressources qui comptent ou non, période observée et exemples chiffrés pour calculer votre pension de réversion."
 theme: reversion
 date: 2026-12-19
-publish: non
+publish: oui
 ---
 ## Vos ressources : ce qui compte, ce qui ne compte pas
 
