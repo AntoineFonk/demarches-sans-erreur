@@ -68,6 +68,7 @@ def main():
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>\n")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
     (OUT / ".nojekyll").write_text("")
+    (OUT / "googlef7544cc784834127.html").write_text("google-site-verification: googlef7544cc784834127.html")  # Search Console
     print(len(arts), "articles ->", OUT)
 
 main()
