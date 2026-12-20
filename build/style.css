@@ -1,0 +1,9 @@
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Inter,sans-serif;color:#1d2433;background:#fafaf7;line-height:1.65;font-size:18px}
+header{background:#14365d;padding:14px 20px}.brand{color:#fff;text-decoration:none;font-weight:700;font-size:20px}.brand span{color:#f2b43c}
+main{max-width:760px;margin:0 auto;padding:24px 20px 40px}h1{font-size:30px;line-height:1.25;color:#14365d;margin:.3em 0}h2{color:#14365d;margin-top:1.6em;font-size:23px}
+a{color:#1a5fa8}.meta,.crumb,.small{color:#667085;font-size:15px}table{border-collapse:collapse;width:100%;font-size:15px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #d9dde3;padding:8px 10px;text-align:left;vertical-align:top}th{background:#eef2f7}
+.cta{background:#fff7e6;border:2px solid #f2b43c;border-radius:10px;padding:18px 20px;margin:32px 0}.cta .k{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#a86a00}
+.btn{display:inline-block;background:#14365d;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700;margin:6px 0}
+.hero{padding:10px 0 6px}.theme ul{list-style:none;padding:0}.theme li{background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:14px 16px;margin:10px 0}.theme li a{font-weight:700;text-decoration:none}.theme li p{margin:.3em 0 0;font-size:15px;color:#475467}
+footer{max-width:760px;margin:0 auto;padding:20px;font-size:14px;color:#667085;border-top:1px solid #e3e6ea}
